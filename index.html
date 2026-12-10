@@ -443,6 +443,41 @@
 				text-decoration: underline;
 			}
 
+			/* External collaborator logos */
+			.collab-logos {
+				list-style: none;
+				display: flex;
+				flex-wrap: wrap;
+				align-items: center;
+				gap: 1.75rem 3.5rem;
+				margin: 1.5rem 0 0 0;
+				padding: 0;
+			}
+
+			.collab-logos li {
+				margin: 0;
+				padding: 0;
+			}
+
+			#main .collab-logos a {
+				display: block;
+				border-bottom: 0;
+			}
+
+			.collab-logos img {
+				display: block;
+				width: auto;
+				height: 40px;
+			}
+
+			.collab-logos .logo-workday {
+				height: 58px;
+			}
+
+			.collab-logos .logo-ci {
+				height: 60px;
+			}
+
 			/* Join us */
 			.recruit-callout {
 				background: linear-gradient(135deg, rgba(29, 78, 216, 0.08) 0%, rgba(75, 156, 211, 0.10) 100%);
@@ -1082,6 +1117,19 @@
 								<span class="fact-title">Postgraduate Scholarship &ndash; Doctoral</span>
 								<span class="fact-meta">Natural Sciences and Engineering Research Council of Canada &middot; $63,000 over 36 months &middot; Role: PI &middot; Apr 2021</span>
 							</li>
+						</ul>
+					</section>
+
+				<!-- External Collaborators -->
+					<section id="external-collaborators">
+						<header class="major">
+							<h2>External Collaborators</h2>
+						</header>
+
+						<ul class="collab-logos">
+							<li><a href="https://research.google/"><img class="logo-google" src="images/collaborators/google.svg" alt="Google" /></a></li>
+							<li><a href="https://www.workday.com/"><img class="logo-workday" src="images/collaborators/workday.svg" alt="Workday" /></a></li>
+							<li><a href="https://www.carolina-instruments.com/"><img class="logo-ci" src="images/collaborators/carolina-instruments.png" alt="Carolina Instruments" /></a></li>
 						</ul>
 					</section>
 
